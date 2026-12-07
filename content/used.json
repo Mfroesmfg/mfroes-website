@@ -90,8 +90,8 @@
     },
     {
       "title": {
-        "en": "Refurbished Oliver 240 Gravity Table",
-        "es": "Mesa de gravedad Reconstruida marca Oliver 240"
+        "en": "Oliver 240 Gravity Table",
+        "es": "Mesa de gravedad Oliver 240"
       },
       "desc": {
         "en": "Completely Refurbished Oliver 240 Gravity Table\n*Capacity of 5-6 ton/hr",
@@ -101,6 +101,21 @@
       "imgs": [
         "/images/WhatsApp Image 2026-12-07 at 2.33.53 PM (5).jpeg",
         "/images/WhatsApp Image 2026-12-07 at 2.33.53 PM (3).jpeg"
+      ]
+    },
+    {
+      "title": {
+        "en": "Oliver 160 Gravity Table",
+        "es": "Mesa de gravedad  Oliver 160"
+      },
+      "desc": {
+        "en": "Completely Refurbished Oliver 160 Gravity Table\n*Capacity of 3-4 ton/hr",
+        "es": "Mesa de Gravedad Oliver 160 Completamente Reacondicionada\n* Capacidad de 3–4 toneladas por hora."
+      },
+      "status": "sold",
+      "imgs": [
+        "/images/WhatsApp Image 2026-12-07 at 2.33.53 PM (2).jpeg",
+        "/images/WhatsApp Image 2026-12-07 at 2.33.53 PM.jpeg"
       ]
     }
   ]
