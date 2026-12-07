@@ -87,6 +87,21 @@
         "/images/WhatsApp Image 2026-09-28 at 8.13.55 AM (2).jpeg",
         "/images/WhatsApp Image 2026-09-28 at 8.13.55 AM (1).jpeg"
       ]
+    },
+    {
+      "title": {
+        "en": "Refurbished Oliver 240 Gravity Table",
+        "es": "Mesa de gravedad Reconstruida marca Oliver 240"
+      },
+      "desc": {
+        "en": "Completely Refurbished Oliver 240 Gravity Table\n*Capacity of 5-6 ton/hr",
+        "es": "Mesa de Gravedad Oliver 240 Completamente Reacondicionada\n*Capacidad de 5–6 toneladas por hora."
+      },
+      "status": "sold",
+      "imgs": [
+        "/images/WhatsApp Image 2026-12-07 at 2.33.53 PM (5).jpeg",
+        "/images/WhatsApp Image 2026-12-07 at 2.33.53 PM (3).jpeg"
+      ]
     }
   ]
 }
