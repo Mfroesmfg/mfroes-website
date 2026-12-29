@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Training Videos | MFroes</title>
+<meta name="description" content="Training videos for MFroes equipment, by category: seed cleaners, gravity separators, destoners, polishers, magnetic separators, bucket elevators and belt conveyors. English and Spanish.">
+<meta name="claude:search" content="Training video library for MFroes seed cleaning machines. Equipment is grouped by category (seed cleaners, gravity separators, destoners and more); pick a machine and a language and watch its short parts in order. Light off-white industrial page with bold condensed headings, green and gold accents, machine photos and support phone numbers.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f7f4;--card:#ffffff;--line:#d9ddd3;--ink:#1f2a17;--mute:#55604b;--green:#4e9d2d;--gold:#b9922e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.eyebrow{font-family:Oswald,"Arial Narrow",sans-serif;text-transform:uppercase}
+a{color:var(--green)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:20px}
+.eyebrow{color:var(--gold);font-weight:600;font-size:14px;letter-spacing:.32em;margin:0 0 14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px;border-bottom:1px solid var(--line)}
+.top img{width:52px;height:52px;display:block;border-radius:50%}
+.lang{display:flex;gap:8px}
+.lang button{background:transparent;border:1px solid #b9bfb1;color:var(--ink);padding:9px 16px;min-height:44px;font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.08em;text-transform:uppercase;border-radius:0}
+.lang button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.intro{padding-block:48px 8px}
+h1{font-size:clamp(40px,7vw,76px);line-height:1;margin:0 0 18px;font-weight:700;letter-spacing:.005em}
+h1 span{color:var(--green);display:block}
+.intro p{color:var(--mute);margin:0;max-width:36em;font-size:19px}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.cats a{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border:1px solid #b9bfb1;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;background:var(--card)}
+.cats a:hover{border-color:var(--green);color:var(--green)}
+</style>
+<header class="wrap">
+  <div class="top">
+    <a href="/"><img src="img/logo-color.png" alt="MFroes"></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="l-en" data-l="en">English</button>
+      <button id="l-es" data-l="es">Español</button>
+    </div>
+  </div>
+  <div class="intro">
+    <p class="eyebrow" id="eye"></p>
+    <h1><span id="h1a"></span><span id="h1b"></span></h1>
+    <p id="lead"></p>
+  </div>
+  <nav class="cats" id="cats" aria-label="Equipment"></nav>
+</header>
+
+<style>
+main{padding-block:26px 56px}
+.cat{padding-block:34px;border-bottom:1px solid var(--line);scroll-margin-top:20px}
+.cat h2{font-size:clamp(28px,4vw,38px);line-height:1.05;margin:0 0 18px;font-weight:700}
+.machines{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.mach{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--line);border-radius:0;color:var(--ink);padding:16px;display:flex;align-items:center;gap:16px;text-align:left;width:100%}
+button.mach:hover{border-top-color:var(--green)}
+.mach[aria-pressed=true]{border-top-color:var(--green);box-shadow:0 10px 24px rgba(31,42,23,.08)}
+.mach img{width:110px;height:80px;object-fit:contain;flex:none}
+.mach b{display:block;font-family:Oswald,sans-serif;text-transform:uppercase;font-size:21px;line-height:1.15;font-weight:600}
+.mach span{display:block;color:var(--gold);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.soon{border-style:dashed;border-top-width:1px;color:var(--mute);min-height:80px}
+.soon b{color:var(--mute);font-size:18px}
+.player{margin-top:24px}
+.player .sub{color:var(--gold);margin:0 0 16px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+.parts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.part{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.part video{width:100%;aspect-ratio:9/16;display:block;background:#1f2a17}
+.part div{padding:16px 18px 20px}
+.part b{display:block;color:var(--gold);font-family:Oswald,sans-serif;font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:4px}
+.part h3{font-size:22px;line-height:1.1;margin:0 0 8px;font-weight:600}
+.part p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
+</style>
+<main class="wrap" id="main"></main>
+
+<style>
+footer{background:#1f2a17;color:#f2f3ee;padding-block:34px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 44px;align-items:baseline}
+footer h3{margin:0;font-size:26px;font-weight:600}
+footer span{color:#c9cfc0}
+footer a{color:#fff;font-family:Oswald,sans-serif;font-size:20px;letter-spacing:.04em;text-decoration:none}
+</style>
+<footer>
+  <div class="wrap">
+    <h3 id="help"></h3>
+    <span>USA: <a href="tel:+18067870418">806-787-0418</a></span>
+    <span>México: <a href="tel:+526251041729">625-104-1729</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  const TXT = {
+    en: { eye: "Customer support · Training", h1a: "Training", h1b: "Videos.", lead: "Short videos for the people who run your MFroes equipment. Find your machine, then watch the parts in order before the first run. Come back any time.",
+          sub: "4 parts · watch in order", vids: "4 training videos", part: "Part", soon: "Training videos coming soon", help: "Questions? Call us." },
+    es: { eye: "Soporte al cliente · Capacitación", h1a: "Videos de", h1b: "Capacitación.", lead: "Videos cortos para las personas que van a operar su equipo MFroes. Busque su máquina y vea las partes en orden antes de arrancarla por primera vez. Puede regresar cuando quiera.",
+          sub: "4 partes · véalas en orden", vids: "4 videos de capacitación", part: "Parte", soon: "Videos de capacitación muy pronto", help: "¿Dudas? Llámenos." }
+  };
+  // Equipment categories. Add a machine to a category's list when its videos are ready.
+  const CATS = [
+    { id: "seed-cleaners", name: { en: "Seed cleaners", es: "Cribadoras de precisión" }, machines: ["c588"] },
+    { id: "gravity-separators", name: { en: "Gravity separators", es: "Mesas de gravedad" }, machines: ["gravity"] },
+    { id: "destoners", name: { en: "Destoners", es: "Despedradoras" }, machines: [] },
+    { id: "polishers", name: { en: "Polishers", es: "Pulidoras" }, machines: [] },
+    { id: "magnetic-separators", name: { en: "Magnetic separators", es: "Separadores magnéticos" }, machines: [] },
+    { id: "bucket-elevators", name: { en: "Bucket elevators", es: "Elevadores de cangilones" }, machines: [] },
+    { id: "belt-conveyors", name: { en: "Belt conveyors", es: "Bandas transportadoras" }, machines: [] }
+  ];
+  const M = {
+    c588: { img: "img/c588.png",
+      name: { en: "C588 seed cleaner", es: "Cribadora de precisión C588" },
+      parts: {
+        en: [["How it works & the controls", "How the C588 cleans in four stages, and what the feed gate wheel, feeder air gate, top air and bottom air do."],
+             ["Screens & startup", "Picking your screens, reading screen sizes, the 2-minute check, startup order, setting feed and air, and shutdown."],
+             ["Reading the outlets", "What each outlet tells you, and how to fix the most common cleaning problems."],
+             ["Maintenance", "Lock out / tag out, daily and weekly checks, ball trays, greasing every 500 hours, ducting, and yearly storage."]],
+        es: [["Cómo funciona y los controles", "Cómo limpia la C588 en cuatro pasos, y para qué sirven la compuerta de alimentación, la compuerta de limpieza, el aire de arriba y el aire de abajo."],
+             ["Cribas y arranque", "Cómo escoger las cribas, cómo leer las medidas, la revisión de 2 minutos, el orden de arranque, cómo ajustar la semilla y el aire, y cómo apagarla."],
+             ["Leer las salidas", "Lo que le dice cada salida, y cómo arreglar los problemas más comunes."],
+             ["Mantenimiento", "Bloqueo y etiquetado, revisión diaria y semanal, pelotitas de hule, engrasado cada 500 horas, ductos y guardado al final del año."]] } },
+    gravity: { img: "img/gravity.png",
+      name: { en: "Gravity table", es: "Mesa de gravedad" },
+      parts: {
+        en: [["How it works & the 5 controls", "How the gravity table separates by weight, and the five controls you use to adjust it."],
+             ["Startup, step by step", "Starting the table in the right order and getting the bed set up."],
+             ["Reading the bed · 6 common problems", "What the bed is telling you, and how to fix the six most common problems."],
+             ["Maintenance", "The care that keeps your gravity table working right."]],
+        es: [["Cómo funciona y los 5 controles", "Cómo separa por peso la mesa de gravedad, y los cinco controles para ajustarla."],
+             ["Arranque, paso a paso", "Cómo arrancar la mesa en orden y dejar la cama bien acomodada."],
+             ["Leer la cama · 6 problemas comunes", "Lo que le dice la cama, y cómo arreglar los seis problemas más comunes."],
+             ["Mantenimiento", "Los cuidados que mantienen su mesa de gravedad trabajando bien."]] } }
+  };
+  const $ = id => document.getElementById(id);
+  let st = { l: "en", m: null };
+  try { st = Object.assign(st, JSON.parse(localStorage.getItem("mf-training") || "{}")); } catch (e) {}
+  function fromHash() {
+    const h = (location.hash || "").slice(1).split("-");
+    const k = h.slice(0, -1).join("-") || h[0];
+    if (TXT[h[h.length - 1]]) st.l = h[h.length - 1];
+    if (M[h[0]]) st.m = h[0]; else if (CATS.some(c => c.id === k || c.id === h.join("-"))) st.m = null;
+  }
+  fromHash();
+
+  function render() {
+    const t = TXT[st.l];
+    document.documentElement.lang = st.l;
+    $("eye").textContent = t.eye; $("h1a").textContent = t.h1a; $("h1b").textContent = t.h1b; $("lead").textContent = t.lead; $("help").textContent = t.help;
+    for (const l of ["en", "es"]) $("l-" + l).setAttribute("aria-pressed", st.l === l);
+    $("cats").innerHTML = CATS.map(c => `<a href="#${c.id}" data-c="${c.id}">${c.name[st.l]}</a>`).join("");
+    $("main").innerHTML = CATS.map(c => {
+      const cards = c.machines.length
+        ? c.machines.map(k => `<button class="mach" data-m="${k}" aria-pressed="${k === st.m}"><img src="${M[k].img}" alt=""><div><span>${t.vids}</span><b>${M[k].name[st.l]}</b></div></button>`).join("")
+        : `<div class="mach soon"><div><b>${t.soon}</b></div></div>`;
+      const open = c.machines.includes(st.m);
+      const player = open ? `<div class="player" id="player"><p class="sub">${M[st.m].name[st.l]} · ${t.sub}</p><div class="parts">${
+        M[st.m].parts[st.l].map((p, i) => { const f = `videos/${st.m}-part${i + 1}-${st.l}`;
+          return `<article class="part"><video controls playsinline preload="none" poster="${f}.jpg" src="${f}.mp4"></video><div><b>${t.part} ${i + 1}</b><h3>${p[0]}</h3><p>${p[1]}</p></div></article>`; }).join("")
+      }</div></div>` : "";
+      return `<section class="cat" id="${c.id}"><h2>${c.name[st.l]}</h2><div class="machines">${cards}</div>${player}</section>`;
+    }).join("");
+    try { localStorage.setItem("mf-training", JSON.stringify(st)); } catch (e) {}
+  }
+  document.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.l) { st.l = b.dataset.l; render(); if (st.m) history.replaceState(null, "", "#" + st.m + "-" + st.l); }
+    if (b.dataset.m) {
+      st.m = st.m === b.dataset.m ? null : b.dataset.m; render();
+      if (st.m) { history.replaceState(null, "", "#" + st.m + "-" + st.l); $("player").scrollIntoView({ behavior: "smooth", block: "start" }); }
+    }
+  });
+  window.addEventListener("hashchange", () => { fromHash(); render(); });
+  render();
+  if (st.m && M[(location.hash.slice(1).split("-"))[0]]) requestAnimationFrame(() => $("player")?.scrollIntoView({ block: "start" }));
+}
+</script>
+</body>
+</html>

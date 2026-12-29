@@ -168,6 +168,9 @@
   .btn-primary{background:var(--grain);color:#1a1710;border:1px solid var(--grain)}
   .btn-primary:hover{background:var(--tan-2);border-color:var(--tan-2);transform:translateY(-2px)}
   .btn-ghost{background:transparent;color:var(--bone);border:1px solid rgba(35,42,25,.28)}
+  .train-strip{margin-top:40px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between;background:var(--steel);border:1px solid var(--line);border-left:4px solid var(--grain);padding:26px 28px}
+  .train-strip h3{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:1.6rem;line-height:1.1;color:var(--bone);margin:6px 0 6px}
+  .train-strip p{color:var(--muted);max-width:40em}
   .btn-ghost:hover{border-color:var(--grain);color:var(--tan-2);transform:translateY(-2px)}
   .grain-tex{background-image:radial-gradient(rgba(0,0,0,.014) 1px, transparent 1px),radial-gradient(rgba(0,0,0,.018) 1px, transparent 1px);background-size:5px 5px, 7px 7px;background-position:0 0, 3px 4px}
 
@@ -820,6 +823,14 @@
       <p data-i18n="vid.p">Specs tell part of the story — watching the airflow, the shake, and the separation tells the rest. Here's our equipment doing the work.</p>
     </div>
     <div id="videoGrid"></div>
+    <div class="train-strip">
+      <div>
+        <span class="eyebrow" data-i18n="train.eyebrow">For customers</span>
+        <h3 data-i18n="train.h3">Already own an MFroes machine?</h3>
+        <p data-i18n="train.p">Step-by-step training videos for the people who run it, in English and Spanish.</p>
+      </div>
+      <a class="btn btn-primary train-link" href="/training/" data-i18n="train.btn">Watch training videos &rarr;</a>
+    </div>
   </div>
 </section>
 
@@ -938,6 +949,7 @@
         <a href="#process" data-i18n="nav.how">How It Works</a>
         <a href="#plants" data-i18n="nav.plants">Plants</a>
         <a href="#videos" data-i18n="nav.videos">Videos</a>
+        <a href="/training/" class="train-link" data-i18n="nav.training">Customer Training</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
         <a href="https://facebook.com/manufacturerafroes">Facebook</a>
         <a href="https://instagram.com/mfroesmx/">Instagram</a>
@@ -968,6 +980,7 @@
   const ES = {
     'nav.products':'Productos','nav.about':'Nosotros','nav.how':'Cómo Funciona','nav.plants':'Plantas','nav.videos':'Videos','nav.contact':'Contacto','nav.cta':'Contáctanos',
     'plant.eyebrow':'Nuestro Trabajo en el Campo','plant.h2':'Plantas y Líneas que Hemos Ayudado a Construir','plant.p':'Desde plantas completas que diseñamos, fabricamos e instalamos desde cero, hasta operaciones que funcionan con nuestro equipo y nuestra asesoría — esto es parte del trabajo del que estamos orgullosos.',
+    'train.eyebrow':'Para clientes','train.h3':'¿Ya tiene una máquina MFroes?','train.p':'Videos de capacitación paso a paso para quien la opera, en español e inglés.','train.btn':'Ver videos de capacitación &rarr;','nav.training':'Capacitación',
     'vid.eyebrow':'Míralo','vid.h2':'Mira Nuestras Máquinas Trabajar','vid.p':'Las fichas técnicas cuentan parte de la historia — ver el flujo de aire, el sacudido y la separación cuenta el resto. Aquí está nuestro equipo haciendo el trabajo.',
     'hero.eyebrow':'Maquinaria para Limpieza, Clasificación y Acondicionamiento de Semilla',
     'hero.h1':'Arraigados en la Tradición.<span class="accent">Hechos para Durar.</span>',
@@ -1037,6 +1050,7 @@
     if(waB&&snB){ waB.className=(l==='es')?'btn btn-primary':'btn btn-ghost'; snB.className=(l==='es')?'btn btn-ghost':'btn btn-primary'; }
     var _tu=document.getElementById('usTextUs'); if(_tu) _tu.style.display=(l==='es')?'none':'';
     if(activeSub) renderSubpage(activeSub);
+    document.querySelectorAll('.train-link').forEach(function(a){ a.setAttribute('href', l==='es' ? '/training/#es' : '/training/'); });
     if(typeof renderVideos==='function') renderVideos();
     if(typeof renderPlants==='function') renderPlants();
     if(typeof renderCrops==='function') renderCrops();
