@@ -103,7 +103,7 @@ footer a{color:#fff;font-family:Oswald,sans-serif;font-size:20px;letter-spacing:
   const CATS = [
     { id: "seed-cleaners", name: { en: "Seed cleaners", es: "Cribadoras de precisión" }, machines: ["c588", "genx8026"] },
     { id: "gravity-separators", name: { en: "Gravity separators", es: "Mesas de gravedad" }, machines: ["gravity"] },
-    { id: "destoners", name: { en: "Destoners", es: "Despedradoras" }, machines: [] },
+    { id: "destoners", name: { en: "Destoners", es: "Despedradoras" }, machines: ["destoner"] },
     { id: "polishers", name: { en: "Polishers", es: "Pulidoras" }, machines: [] },
     { id: "magnetic-separators", name: { en: "Magnetic separators", es: "Separadores magnéticos" }, machines: [] },
     { id: "bucket-elevators", name: { en: "Bucket elevators", es: "Elevadores de cangilones" }, machines: [] },
@@ -132,6 +132,17 @@ footer a{color:#fff;font-family:Oswald,sans-serif;font-size:20px;letter-spacing:
              ["Instalación y arranque", "Una base firme, cómo escoger cribas, cómo poner el modo, la revisión antes de arrancar, el orden de arranque, la alimentación, el orden para ajustar, el aire y cómo apagarla."],
              ["Leer las salidas", "Lo que le dice cada salida, y cómo arreglar los problemas más comunes."],
              ["Mantenimiento", "Candado y etiqueta, revisión diaria, pelotitas de hule, engrase, ductos, errores comunes y piezas de cada año."]] } },
+    destoner: { img: "img/destoner.png",
+      name: { en: "MFroes destoner", es: "Despedradora MFroes" },
+      parts: {
+        en: [["How it works & the controls", "How a destoner separates by weight, how air and the deck move stones up and seed down, and the feeder, tilt, vibration, air and stone gates."],
+             ["Setup & startup", "Setting it up, the first run, starting settings, opening the air, balancing the deck, a good bed, and raising capacity."],
+             ["Reading the deck", "The right pattern, piling at the stone end, a bare stone end, dead spots, too much or too little air, and too much feed."],
+             ["Maintenance", "Lock out / tag out, care of the deck, belts and bearings, air filters, and a daily check."]],
+        es: [["Cómo funciona y los controles", "Cómo separa por peso, cómo el aire y la cama suben la piedra y bajan la semilla, y el alimentador, la inclinación, la vibración, el aire y las compuertas de piedra."],
+             ["Instalación y arranque", "Instalación, la primera vez, cómo empezar, abrir el aire, emparejar la cama, una buena cama, y más capacidad."],
+             ["Leer la cama", "El dibujo correcto, cuando se carga al lado de la piedra, cuando queda vacío, partes muertas, mucho o poco aire, y mucha alimentación."],
+             ["Mantenimiento", "Candado y etiqueta, cuidado de la cama, bandas y baleros, filtros del aire, y la revisión diaria."]] } },
     gravity: { img: "img/gravity.png",
       name: { en: "Gravity table", es: "Mesa de gravedad" },
       parts: {
