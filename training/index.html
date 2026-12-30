@@ -157,7 +157,7 @@ footer a{color:#fff;font-family:Oswald,sans-serif;font-size:20px;letter-spacing:
       const open = c.machines.includes(st.m);
       const player = open ? `<div class="player" id="player"><p class="sub">${M[st.m].name[st.l]} · ${t.sub}</p><div class="parts">${
         M[st.m].parts[st.l].map((p, i) => { const f = `videos/${st.m}-part${i + 1}-${st.l}`;
-          return `<article class="part"><video controls playsinline preload="none" poster="${f}.jpg" src="${f}.mp4"></video><div><b>${t.part} ${i + 1}</b><h3>${p[0]}</h3><p>${p[1]}</p></div></article>`; }).join("")
+          return `<article class="part"><video controls playsinline preload="none" poster="${f}.jpg" src="/${st.m}-part${i + 1}-${st.l}.mp4"></video><div><b>${t.part} ${i + 1}</b><h3>${p[0]}</h3><p>${p[1]}</p></div></article>`; }).join("")
       }</div></div>` : "";
       return `<section class="cat" id="${c.id}"><h2>${c.name[st.l]}</h2><div class="machines">${cards}</div>${player}</section>`;
     }).join("");
